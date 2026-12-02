@@ -1,0 +1,245 @@
+{
+  "note": "DRAFT pilot list written for the project. Every definition and example must be checked by the author (Objective 2) before use in the experiment. Changing a definition changes its meaning hash, so older images for that word stop being shown.",
+  "words": [
+    {
+      "word": "inevitable",
+      "part_of_speech": "adjective",
+      "definition": "Certain to happen; impossible to avoid.",
+      "example": "With the river rising every hour, flooding in the lower streets was inevitable."
+    },
+    {
+      "word": "reluctant",
+      "part_of_speech": "adjective",
+      "definition": "Unwilling or hesitant to do something.",
+      "example": "She was reluctant to lend her new bike to a classmate she barely knew."
+    },
+    {
+      "word": "responsible",
+      "part_of_speech": "adjective",
+      "definition": "Doing one's duties and accepting the results of one's own actions.",
+      "example": "A responsible pet owner walks the dog every day, even in the rain."
+    },
+    {
+      "word": "consistent",
+      "part_of_speech": "adjective",
+      "definition": "Acting or happening in the same reliable way over time.",
+      "example": "His consistent practice every evening slowly improved his piano playing."
+    },
+    {
+      "word": "meticulous",
+      "part_of_speech": "adjective",
+      "definition": "Showing very careful attention to every detail.",
+      "example": "The meticulous editor checked every comma before the book went to print."
+    },
+    {
+      "word": "resilient",
+      "part_of_speech": "adjective",
+      "definition": "Able to recover quickly after difficulties or setbacks.",
+      "example": "The resilient team lost the first match but won the next three."
+    },
+    {
+      "word": "ambiguous",
+      "part_of_speech": "adjective",
+      "definition": "Able to be understood in more than one way; not clear.",
+      "example": "The ambiguous message left everyone unsure whether the meeting was cancelled."
+    },
+    {
+      "word": "candid",
+      "part_of_speech": "adjective",
+      "definition": "Honest and direct, even when the truth is uncomfortable.",
+      "example": "My coach gave me a candid opinion of my weak serve."
+    },
+    {
+      "word": "diligent",
+      "part_of_speech": "adjective",
+      "definition": "Working hard and carefully over a long period.",
+      "example": "The diligent student reviewed her notes every night before the exam."
+    },
+    {
+      "word": "frugal",
+      "part_of_speech": "adjective",
+      "definition": "Careful to spend as little money as possible.",
+      "example": "Being frugal, he repaired his old shoes instead of buying new ones."
+    },
+    {
+      "word": "hostile",
+      "part_of_speech": "adjective",
+      "definition": "Unfriendly and ready to argue or fight.",
+      "example": "The guard dog gave the stranger a hostile growl."
+    },
+    {
+      "word": "humble",
+      "part_of_speech": "adjective",
+      "definition": "Not proud; not thinking of yourself as better than others.",
+      "example": "Despite winning the prize, she stayed humble and thanked her teachers."
+    },
+    {
+      "word": "impulsive",
+      "part_of_speech": "adjective",
+      "definition": "Acting suddenly without thinking about the results.",
+      "example": "In an impulsive moment, he spent all his savings on a guitar."
+    },
+    {
+      "word": "indifferent",
+      "part_of_speech": "adjective",
+      "definition": "Not caring or interested either way.",
+      "example": "He seemed indifferent to the result and kept scrolling on his phone."
+    },
+    {
+      "word": "jubilant",
+      "part_of_speech": "adjective",
+      "definition": "Extremely happy and excited, especially because of success.",
+      "example": "The jubilant fans ran onto the field after the final goal."
+    },
+    {
+      "word": "lenient",
+      "part_of_speech": "adjective",
+      "definition": "Not strict; allowing more than usual or punishing less than expected.",
+      "example": "The lenient teacher accepted the late homework without a penalty."
+    },
+    {
+      "word": "negligent",
+      "part_of_speech": "adjective",
+      "definition": "Failing to take proper care with something one is responsible for.",
+      "example": "The negligent driver left the car unlocked with the keys inside."
+    },
+    {
+      "word": "obsolete",
+      "part_of_speech": "adjective",
+      "definition": "No longer used because something newer has replaced it.",
+      "example": "Smartphones have made many paper maps obsolete."
+    },
+    {
+      "word": "persistent",
+      "part_of_speech": "adjective",
+      "definition": "Continuing firmly despite difficulty or opposition.",
+      "example": "After ten failed attempts, the persistent inventor finally made the lamp work."
+    },
+    {
+      "word": "precarious",
+      "part_of_speech": "adjective",
+      "definition": "Not safe or steady; likely to fall or fail.",
+      "example": "The vase stood in a precarious position on the edge of the shelf."
+    },
+    {
+      "word": "prudent",
+      "part_of_speech": "adjective",
+      "definition": "Wise and careful, especially about future risks.",
+      "example": "It is prudent to save some money for emergencies."
+    },
+    {
+      "word": "abundant",
+      "part_of_speech": "adjective",
+      "definition": "Existing in large amounts; more than enough.",
+      "example": "After the rains, fresh fruit was abundant in the market."
+    },
+    {
+      "word": "scarce",
+      "part_of_speech": "adjective",
+      "definition": "Available only in small amounts; not enough.",
+      "example": "During the drought, clean water was scarce in the village."
+    },
+    {
+      "word": "vulnerable",
+      "part_of_speech": "adjective",
+      "definition": "Easily harmed, hurt or attacked.",
+      "example": "Without its shell, the young turtle was vulnerable to birds."
+    },
+    {
+      "word": "tedious",
+      "part_of_speech": "adjective",
+      "definition": "Long, slow and boring.",
+      "example": "Copying the whole dictionary by hand was a tedious task."
+    },
+    {
+      "word": "vigilant",
+      "part_of_speech": "adjective",
+      "definition": "Carefully watching for possible danger or problems.",
+      "example": "The vigilant lifeguard kept her eyes on the swimmers all afternoon."
+    },
+    {
+      "word": "cautious",
+      "part_of_speech": "adjective",
+      "definition": "Careful to avoid risks or danger.",
+      "example": "The cautious hiker tested each rock before stepping on it."
+    },
+    {
+      "word": "arrogant",
+      "part_of_speech": "adjective",
+      "definition": "Behaving as if one is more important or able than others.",
+      "example": "The arrogant player refused to pass the ball to his teammates."
+    },
+    {
+      "word": "skeptical",
+      "part_of_speech": "adjective",
+      "definition": "Doubting that something is true or will work.",
+      "example": "She was skeptical of the advert that promised fluent English in a week."
+    },
+    {
+      "word": "generous",
+      "part_of_speech": "adjective",
+      "definition": "Happy to give time, money or help to others.",
+      "example": "The generous neighbour shared her harvest with the whole street."
+    },
+    {
+      "word": "anxious",
+      "part_of_speech": "adjective",
+      "definition": "Worried and nervous about something that might happen.",
+      "example": "He felt anxious while waiting for his exam results."
+    },
+    {
+      "word": "tranquil",
+      "part_of_speech": "adjective",
+      "definition": "Calm, quiet and peaceful.",
+      "example": "The lake was tranquil in the early morning before anyone arrived."
+    },
+    {
+      "word": "deteriorate",
+      "part_of_speech": "verb",
+      "definition": "To become gradually worse.",
+      "example": "Without repairs, the old bridge began to deteriorate."
+    },
+    {
+      "word": "collaborate",
+      "part_of_speech": "verb",
+      "definition": "To work together with others to achieve something.",
+      "example": "The two schools collaborated to build a science exhibition."
+    },
+    {
+      "word": "procrastinate",
+      "part_of_speech": "verb",
+      "definition": "To delay doing something that should be done now.",
+      "example": "If you procrastinate, the essay will still be unfinished the night before it is due."
+    },
+    {
+      "word": "reconcile",
+      "part_of_speech": "verb",
+      "definition": "To become friendly again after a disagreement.",
+      "example": "After a week of silence, the two friends reconciled and shook hands."
+    },
+    {
+      "word": "hesitate",
+      "part_of_speech": "verb",
+      "definition": "To pause before acting because of doubt or uncertainty.",
+      "example": "She hesitated at the edge of the diving board."
+    },
+    {
+      "word": "compassion",
+      "part_of_speech": "noun",
+      "definition": "A feeling of care for someone who is suffering, and a wish to help.",
+      "example": "Out of compassion, he gave his coat to the shivering stranger."
+    },
+    {
+      "word": "gratitude",
+      "part_of_speech": "noun",
+      "definition": "The feeling of being thankful.",
+      "example": "She wrote a letter to her teacher to express her gratitude."
+    },
+    {
+      "word": "dilemma",
+      "part_of_speech": "noun",
+      "definition": "A situation in which a difficult choice must be made between two options.",
+      "example": "Choosing between the job offer and staying with his family was a real dilemma."
+    }
+  ]
+}

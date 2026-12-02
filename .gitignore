@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/.venv/
+
+# Secrets
+backend/.env
+
+# Runtime data: database and generated images (back these up; they cost money to recreate)
+backend/storage/
